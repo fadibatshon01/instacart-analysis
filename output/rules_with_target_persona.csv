@@ -1,0 +1,37 @@
+antecedents,consequents,support,confidence,lift,antecedent_dept,target_persona
+Organic Yellow Onion,Organic Garlic,0.012177021009687,0.2037548066048405,3.5014038562803664,produce,Loyal weekly fresh
+Organic Garlic,Organic Yellow Onion,0.012177021009687,0.2092547853558818,3.501403856280366,produce,Loyal weekly fresh
+Large Lemon,Limes,0.0147562568096961,0.1890740291682544,2.5914968756639154,produce,Loyal weekly fresh
+Limes,Large Lemon,0.0147562568096961,0.2022530200844882,2.5914968756639154,produce,Loyal weekly fresh
+Organic Lemon,Organic Hass Avocado,0.0114173089973153,0.2506528964862298,2.260575962977598,produce,Loyal weekly fresh
+Organic Hass Avocado,Organic Lemon,0.0114173089973153,0.1029698624792743,2.2605759629775974,produce,Loyal weekly fresh
+Organic Strawberries,Organic Raspberries,0.0181465730499598,0.1333518765024934,1.892555906112837,produce,Loyal weekly fresh
+Organic Raspberries,Organic Strawberries,0.0181465730499598,0.2575397129920957,1.8925559061128367,produce,Loyal weekly fresh
+Organic Strawberries,Organic Blueberries,0.0130583950880968,0.0959609004033139,1.8842559833559775,produce,Loyal weekly fresh
+Organic Blueberries,Organic Strawberries,0.0130583950880968,0.2564102564102564,1.884255983355977,produce,Loyal weekly fresh
+Large Lemon,Organic Avocado,0.0133503840465884,0.1710603803651227,1.8634966073192507,produce,Loyal weekly fresh
+Organic Avocado,Large Lemon,0.0133503840465884,0.145436338467882,1.8634966073192507,produce,Loyal weekly fresh
+Organic Raspberries,Organic Hass Avocado,0.0139695087826493,0.1982580001534801,1.788039459737852,produce,Loyal weekly fresh
+Organic Hass Avocado,Organic Raspberries,0.0139695087826493,0.1259875158490198,1.7880394597378515,produce,Loyal weekly fresh
+Organic Fuji Apple,Banana,0.0182898639277381,0.4031104755094744,1.7797189399367122,produce,Loyal weekly fresh
+Banana,Organic Fuji Apple,0.0182898639277381,0.0807491226813721,1.779718939936712,produce,Loyal weekly fresh
+Limes,Organic Avocado,0.0117687771880922,0.1613058622989698,1.7572328933984058,produce,Loyal weekly fresh
+Organic Avocado,Limes,0.0117687771880922,0.1282066385886372,1.7572328933984056,produce,Loyal weekly fresh
+Bag of Organic Bananas,Organic Large Extra Fancy Fuji Apple,0.0126609656723721,0.0679660967751299,1.7381660773625611,produce,Loyal weekly fresh
+Organic Large Extra Fancy Fuji Apple,Bag of Organic Bananas,0.0126609656723721,0.3237917444513586,1.738166077362561,produce,Loyal weekly fresh
+Bag of Organic Bananas,Organic Raspberries,0.0221533104248169,0.1189225276479637,1.6877717657449889,produce,Loyal weekly fresh
+Organic Raspberries,Bag of Organic Bananas,0.0221533104248169,0.3144041132683601,1.6877717657449889,produce,Loyal weekly fresh
+Organic Yellow Onion,Organic Hass Avocado,0.0110198795815906,0.1843926713413255,1.662991517061237,produce,Loyal weekly fresh
+Organic Hass Avocado,Organic Yellow Onion,0.0110198795815906,0.0993855456939432,1.6629915170612368,produce,Loyal weekly fresh
+Honeycrisp Apple,Banana,0.0156349272866385,0.3758123212893164,1.6591985242131404,produce,Loyal weekly fresh
+Banana,Honeycrisp Apple,0.0156349272866385,0.0690276683616223,1.6591985242131404,produce,Loyal weekly fresh
+Bag of Organic Bananas,Organic Hass Avocado,0.0340924145053625,0.1830135554846013,1.6505536150877276,produce,Loyal weekly fresh
+Organic Hass Avocado,Bag of Organic Bananas,0.0340924145053625,0.307470984102214,1.6505536150877276,produce,Loyal weekly fresh
+Organic Baby Spinach,Organic Zucchini,0.0109522895449027,0.0877599653379549,1.6049637923019415,produce,Loyal weekly fresh
+Organic Zucchini,Organic Baby Spinach,0.0109522895449027,0.2002966625463535,1.6049637923019413,produce,Loyal weekly fresh
+Organic Baby Spinach,Organic Garlic,0.0114659738237305,0.0918760831889081,1.5788352546768156,produce,Loyal weekly fresh
+Organic Garlic,Organic Baby Spinach,0.0114659738237305,0.1970358669392306,1.5788352546768154,produce,Loyal weekly fresh
+Bag of Organic Bananas,Apple Honeycrisp Organic,0.0130502842836943,0.0700560215958898,1.5699552317372274,produce,Loyal weekly fresh
+Apple Honeycrisp Organic,Bag of Organic Bananas,0.0130502842836943,0.2924568312632535,1.5699552317372272,produce,Loyal weekly fresh
+Cucumber Kirby,Banana,0.0174841906904187,0.345440948667272,1.525109954525109,produce,Loyal weekly fresh
+Banana,Cucumber Kirby,0.0174841906904187,0.077192102938719,1.525109954525109,produce,Loyal weekly fresh
